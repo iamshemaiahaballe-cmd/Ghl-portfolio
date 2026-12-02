@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shemaiah Aballe — GoHighLevel (GHL) & Digital Systems Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            surface: '#090d16',
+            card: '#111827',
+            cardHover: '#172033',
+            accent: '#10b981',
+            accentGlow: 'rgba(16, 185, 129, 0.16)',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #090d16;
+      color: #f3f4f6;
+      background-image:
+        radial-gradient(at 15% 10%, rgba(16, 185, 129, 0.12) 0px, transparent 50%),
+        radial-gradient(at 85% 20%, rgba(56, 189, 248, 0.08) 0px, transparent 45%);
+    }
+    .glass-nav {
+      background: rgba(9, 13, 22, 0.82);
+      backdrop-filter: blur(14px);
+    }
+    .pulse-step {
+      animation: stepPulse 0.6s ease;
+    }
+    @keyframes stepPulse {
+      0% { transform: scale(0.985); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.45); }
+      70% { transform: scale(1); box-shadow: 0 0 0 10px rgba(16, 185, 129, 0); }
+      100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-emerald-500/30 selection:text-emerald-200">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 glass-nav border-b border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2.5 font-semibold tracking-tight text-white">
+        <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 shadow-[0_0_10px_#34d399]"></span>
+        <span class="font-mono text-sm sm:text-base">shemaiah.ghl</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-7 text-sm text-slate-300">
+        <a href="#workflow" class="hover:text-emerald-400 transition">GHL Workflow</a>
+        <a href="#projects" class="hover:text-emerald-400 transition">Builds</a>
+        <a href="#stack" class="hover:text-emerald-400 transition">Stack</a>
+        <a href="#experience" class="hover:text-emerald-400 transition">Experience</a>
+      </nav>
+      <a href="#contact" class="inline-flex items-center gap-2 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-semibold text-sm px-4 py-2 transition shadow-lg shadow-emerald-500/20">
+        Hire / Connect
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="max-w-6xl mx-auto px-5 sm:px-8 pt-14 pb-16 lg:pt-20 lg:pb-24">
+    <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+      <!-- Left Copy -->
+      <div class="lg:col-span-6 space-y-6">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-xs font-medium">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          Available for Full-Time Remote & GHL Build Projects
+        </div>
+
+        <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-white leading-[1.12]">
+          GoHighLevel Websites, Funnels &amp; <span class="text-emerald-400">CRM Systems</span> That Convert.
+        </h1>
+
+        <p class="text-slate-300 text-base sm:text-lg leading-relaxed">
+          I’m <strong class="text-white font-semibold">Shemaiah Aballe</strong> — a GoHighLevel builder, CRM workflow organizer, and Executive Virtual Assistant from Davao del Sur, Philippines. I build clean GHL pages and funnels wired directly to calendars, pipelines, and automated follow-ups without heavy coding headaches.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-3.5 pt-1">
+          <a href="#projects" class="px-5 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-semibold text-sm transition shadow-lg shadow-emerald-500/20">
+            Explore GHL Builds
+          </a>
+          <a href="#workflow" class="px-5 py-3 rounded-xl bg-slate-800/90 hover:bg-slate-800 border border-slate-700 text-white font-medium text-sm transition">
+            Try Interactive Flow
+          </a>
+        </div>
+
+        <div class="grid grid-cols-3 gap-4 pt-4 border-t border-slate-800/80">
+          <div>
+            <div class="text-xl sm:text-2xl font-bold text-white">GHL + CRM</div>
+            <div class="text-xs text-slate-400 mt-0.5">Funnels, Forms &amp; Pipelines</div>
+          </div>
+          <div>
+            <div class="text-xl sm:text-2xl font-bold text-emerald-400">No-Code</div>
+            <div class="text-xs text-slate-400 mt-0.5">Fast Visual Execution</div>
+          </div>
+          <div>
+            <div class="text-xl sm:text-2xl font-bold text-white">Multi-TZ</div>
+            <div class="text-xs text-slate-400 mt-0.5">Remote Ops &amp; Async Ready</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Interactive GHL Funnel & Automation Simulator -->
+      <div id="workflow" class="lg:col-span-6">
+        <div class="rounded-2xl bg-card border border-slate-800 shadow-2xl overflow-hidden">
+          <!-- Window Top Bar -->
+          <div class="px-4 py-3 bg-slate-900/90 border-b border-slate-800 flex items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="w-3 h-3 rounded-full bg-rose-500/80"></span>
+              <span class="w-3 h-3 rounded-full bg-amber-400/80"></span>
+              <span class="w-3 h-3 rounded-full bg-emerald-400/80"></span>
+              <span class="ml-2 font-mono text-xs text-slate-400">ghl-funnel-simulator.flow</span>
+            </div>
+            <button id="simulateBtn" type="button" class="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1 rounded-md bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-300 border border-emerald-500/30 transition cursor-pointer">
+              <span>⚡</span> Run Lead Flow
+            </button>
+          </div>
+
+          <!-- Interactive Steps -->
+          <div class="p-5 sm:p-6 space-y-4">
+            <div class="flex items-center justify-between text-xs text-slate-400">
+              <span>Click any stage to inspect how I wire it in GoHighLevel:</span>
+              <span id="simStatus" class="font-mono text-emerald-400">READY</span>
+            </div>
+
+            <div class="space-y-2.5" id="flowStepsContainer">
+              <button type="button" data-step="0" class="flow-step w-full text-left p-3.5 rounded-xl bg-slate-900/90 border border-emerald-500/60 transition cursor-pointer">
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-xs uppercase tracking-wider text-emerald-400">01 · GHL Landing Page</span>
+                  <span class="text-xs text-slate-400">Capture</span>
+                </div>
+                <div class="text-sm font-semibold text-white mt-1">High-Clarity Offer Page + Embedded GHL Form</div>
+              </button>
+
+              <button type="button" data-step="1" class="flow-step w-full text-left p-3.5 rounded-xl bg-slate-900/60 border border-slate-800 hover:border-slate-700 transition cursor-pointer">
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-xs uppercase tracking-wider text-sky-400">02 · Calendar &amp; Tagging</span>
+                  <span class="text-xs text-slate-400">Booking</span>
+                </div>
+                <div class="text-sm font-semibold text-white mt-1">Auto-Tag Lead Source + Time-Zone Smart Booking</div>
+              </button>
+
+              <button type="button" data-step="2" class="flow-step w-full text-left p-3.5 rounded-xl bg-slate-900/60 border border-slate-800 hover:border-slate-700 transition cursor-pointer">
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-xs uppercase tracking-wider text-amber-300">03 · CRM Pipeline Stage</span>
+                  <span class="text-xs text-slate-400">Tracking</span>
+                </div>
+                <div class="text-sm font-semibold text-white mt-1">Opportunity Created in "New Inquiry" Pipeline Column</div>
+              </button>
+
+              <button type="button" data-step="3" class="flow-step w-full text-left p-3.5 rounded-xl bg-slate-900/60 border border-slate-800 hover:border-slate-700 transition cursor-pointer">
+                <div class="flex items-center justify-between">
+                  <span class="font-mono text-xs uppercase tracking-wider text-purple-300">04 · Automated Follow-Up</span>
+                  <span class="text-xs text-slate-400">Nurture</span>
+                </div>
+                <div class="text-sm font-semibold text-white mt-1">Instant Confirmation SMS/Email + Reminder Sequence</div>
+              </button>
+            </div>
+
+            <!-- Live Inspector Box -->
+            <div id="stepInspector" class="p-4 rounded-xl bg-slate-950/90 border border-slate-800/90 font-mono text-xs space-y-1.5">
+              <div class="text-emerald-400 font-semibold">// Stage 01 Breakdown</div>
+              <p id="inspectorText" class="font-sans text-slate-300 leading-relaxed">
+                Designed mobile-friendly sections in GoHighLevel with clear value propositions, social proof blocks, and a clean opt-in form that pushes lead details straight into the CRM.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Filterable GHL Builds & Case Studies -->
+  <section id="projects" class="max-w-6xl mx-auto px-5 sm:px-8 py-16 border-t border-slate-800/70">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+      <div>
+        <span class="font-mono text-xs uppercase tracking-widest text-emerald-400">Portfolio Showcase</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">GoHighLevel Websites, Funnels &amp; Systems</h2>
+        <p class="text-slate-400 text-sm sm:text-base mt-2 max-w-2xl">
+          Selected build archetypes showing how I structure GoHighLevel pages, lead capture funnels, and pipeline workflows. Click any card to inspect the setup notes.
+        </p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="flex flex-wrap gap-2" id="filterBar">
+        <button type="button" data-filter="all" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-emerald-500 text-slate-950 cursor-pointer">All Builds</button>
+        <button type="button" data-filter="website" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-slate-300 hover:bg-slate-700 cursor-pointer">GHL Websites</button>
+        <button type="button" data-filter="funnel" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-slate-300 hover:bg-slate-700 cursor-pointer">Lead Funnels</button>
+        <button type="button" data-filter="crm" class="filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-slate-300 hover:bg-slate-700 cursor-pointer">CRM &amp; Workflows</button>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-6" id="projectsGrid">
+      <!-- Card 1 -->
+      <article data-category="funnel" class="project-card group rounded-2xl bg-card hover:bg-cardHover border border-slate-800 hover:border-emerald-500/40 p-6 transition flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-4">
+            <span class="font-mono text-xs px-2.5 py-1 rounded-md bg-emerald-500/10 text-emerald-300 border border-emerald-500/20">Lead Funnel · GHL</span>
+            <span class="text-xs text-slate-400">Opt-In + Calendar</span>
+          </div>
+          <h3 class="text-lg font-bold text-white group-hover:text-emerald-300 transition">Discovery Call &amp; Consultation Funnel</h3>
+          <p class="text-slate-400 text-sm mt-2 leading-relaxed">
+            Multi-step GoHighLevel funnel built to pre-qualify prospects, book discovery calls without back-and-forth emails, and trigger automated reminders.
+          </p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between">
+          <div class="flex flex-wrap gap-1.5">
+            <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300">GHL Funnels</span>
+            <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300">Calendar Sync</span>
+            <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300">Workflows</span>
+          </div>
+          <button type="button" data-modal="funnel1" class="open-modal text-xs font-semibold text-emerald-400 hover:text-emerald-300 cursor-pointer">
+            View Build Notes →
+          </button>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article data-category="website" class="project-card group rounded-2xl bg-card hover:bg-cardHover border border-slate-800 hover:border-emerald-500/40 p-6 transition flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-4">
+            <span class="font-mono text-xs px-2.5 py-1 rounded-md bg-sky-500/10 text-sky-300 border border-sky-500/20">GHL Website · Branded</span>
+            <span class="text-xs text-slate-400">Responsive Layout</span>
+          </div>
+          <h3 class="text-lg font-bold text-white group-hover:text-emerald-300 transition">Service Business &amp; Agency Web Presence</h3>
+          <p class="text-slate-400 text-sm mt-2 leading-relaxed">
+            Clean, mobile-responsive GoHighLevel website featuring service breakdowns, trust sections, custom Canva graphics, and direct inquiry capture.
+          </p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between">
+          <div class="flex flex-wrap gap-1.5">
+            <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300">GHL Website Builder</span>
+            <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300">Canva Assets</span>
+            <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300">Mobile First</span>
+          </div>
+          <button type="button" data-modal="web1" class="open-modal text-xs font-semibold text-emerald-400 hover:text-emerald-300 cursor-pointer">
+            View Build Notes →
+          </button>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article data-category="crm" class="project-card group rounded-2xl bg-card hover:bg-cardHover border border-slate-800 hover:border-emerald-500/40 p-6 transition flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-4">
+            <span class="font-mono text-xs px-2.5 py-1 rounded-md bg-amber-500/10 text-amber-300 border border-amber-500/20">CRM &amp; Pipeline</span>
+            <span class="text-xs text-slate-400">Lead Organization</span>
+          </div>
+          <h3 class="text-lg font-bold text-white group-hover:text-emerald-300 transition">Sales Pipeline &amp; Follow-Up Tracker</h3>
+          <p class="text-slate-400 text-sm mt-2 leading-relaxed">
+            Structured pipeline stages, contact tags, and task reminders designed so leads don’t go cold and executives can see deal status at a glance.
+          </p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between">
+          <div class="flex flex-wrap gap-1.5">
+            <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300">Pipelines</span>
+            <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300">Lead Tagging</span>
+            <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300">Follow-Ups</span>
+          </div>
+          <button type="button" data-modal="crm1" class="open-modal text-xs font-semibold text-emerald-400 hover:text-emerald-300 cursor-pointer">
+            View Build Notes →
+          </button>
+        </div>
+      </article>
+
+      <!-- Card 4 -->
+      <article data-category="funnel" class="project-card group rounded-2xl bg-card hover:bg-cardHover border border-slate-800 hover:border-emerald-500/40 p-6 transition flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-4">
+            <span class="font-mono text-xs px-2.5 py-1 rounded-md bg-purple-500/10 text-purple-300 border border-purple-500/20">Landing Page · Campaign</span>
+            <span class="text-xs text-slate-400">Fast Launch</span>
+          </div>
+          <h3 class="text-lg font-bold text-white group-hover:text-emerald-300 transition">Focused Offer &amp; Campaign Landing Page</h3>
+          <p class="text-slate-400 text-sm mt-2 leading-relaxed">
+            Single-goal GoHighLevel landing page with clear headlines, structured FAQs, and immediate form routing for campaign traffic and outreach.
+          </p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between">
+          <div class="flex flex-wrap gap-1.5">
+            <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300">Landing Pages</span>
+            <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300">Form Routing</span>
+            <span class="text-[11px] font-mono px-2 py-0.5 rounded bg-slate-900 text-slate-300">AI Copy Polish</span>
+          </div>
+          <button type="button" data-modal="land1" class="open-modal text-xs font-semibold text-emerald-400 hover:text-emerald-300 cursor-pointer">
+            View Build Notes →
+          </button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Tech & Tool Stack -->
+  <section id="stack" class="max-w-6xl mx-auto px-5 sm:px-8 py-16 border-t border-slate-800/70">
+    <div class="mb-10">
+      <span class="font-mono text-xs uppercase tracking-widest text-emerald-400">Tools &amp; Strengths</span>
+      <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">My GoHighLevel &amp; Operations Toolkit</h2>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="rounded-2xl bg-card border border-slate-800 p-6">
+        <h3 class="font-bold text-white text-base mb-3">GoHighLevel Page &amp; Funnel Craft</h3>
+        <ul class="space-y-2 text-sm text-slate-300">
+          <li>• Visual Website &amp; Funnel Page Building</li>
+          <li>• Opt-In Forms, Surveys &amp; Thank-You Pages</li>
+          <li>• Mobile &amp; Desktop Layout Spacing Polish</li>
+          <li>• Domain &amp; Basic Setup Troubleshooting</li>
+        </ul>
+      </div>
+
+      <div class="rounded-2xl bg-card border border-slate-800 p-6">
+        <h3 class="font-bold text-white text-base mb-3">CRM, Pipelines &amp; Workflows</h3>
+        <ul class="space-y-2 text-sm text-slate-300">
+          <li>• Pipeline Stages &amp; Lead Qualification</li>
+          <li>• Calendar Booking &amp; Reminder Sequences</li>
+          <li>• Automated Email / SMS &amp; Tagging Logic</li>
+          <li>• AI Tools for Faster Copy &amp; Research</li>
+        </ul>
+      </div>
+
+      <div class="rounded-2xl bg-card border border-slate-800 p-6">
+        <h3 class="font-bold text-white text-base mb-3">Creative &amp; Executive Support</h3>
+        <ul class="space-y-2 text-sm text-slate-300">
+          <li>• Branded Graphics &amp; Visuals (Canva)</li>
+          <li>• Short-Form Video Editing &amp; Media Assets</li>
+          <li>• Schedule, Inbox &amp; Multi-Timezone Ops</li>
+          <li>• Structured Docs, SOPs &amp; Lead Research</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience & Background -->
+  <section id="experience" class="max-w-6xl mx-auto px-5 sm:px-8 py-16 border-t border-slate-800/70">
+    <div class="grid lg:grid-cols-12 gap-8 items-start">
+      <div class="lg:col-span-5">
+        <span class="font-mono text-xs uppercase tracking-widest text-emerald-400">Background</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-white mt-1">Practical Ops + Technical Mindset</h2>
+        <p class="text-slate-400 text-sm sm:text-base mt-3 leading-relaxed">
+          Having studied Computer Engineering and Information Technology, I don’t get intimidated by settings, integrations, or technical details—I just build cleanly inside GoHighLevel so clients get working systems fast.
+        </p>
+      </div>
+
+      <div class="lg:col-span-7 space-y-4">
+        <div class="rounded-2xl bg-card border border-slate-800 p-6">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h3 class="font-bold text-white">Executive Virtual Assistant (Remote)</h3>
+            <span class="font-mono text-xs text-emerald-400">Sept 2025 – Present</span>
+          </div>
+          <p class="text-sm text-slate-300 mt-2 leading-relaxed">
+            Supported remote operations through schedule and workflow coordination, client follow-ups, CRM pipeline organization, research, AI-assisted drafting, and website/landing page plus multimedia content creation.
+          </p>
+        </div>
+
+        <div class="rounded-2xl bg-card border border-slate-800 p-6">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h3 class="font-bold text-white">Academic &amp; Technical Foundation</h3>
+            <span class="font-mono text-xs text-slate-400">UM Digos College · PCDS</span>
+          </div>
+          <p class="text-sm text-slate-300 mt-2 leading-relaxed">
+            Background in Computer Engineering and Information Technology (2016–2019), alongside BS Nursing studies (2024–Present), reinforcing calm organization, attention to detail, and reliable follow-through.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="max-w-6xl mx-auto px-5 sm:px-8 py-16 border-t border-slate-800/70">
+    <div class="rounded-3xl bg-card border border-slate-800 p-7 sm:p-10 grid lg:grid-cols-12 gap-8 items-center">
+      <div class="lg:col-span-6 space-y-4">
+        <span class="font-mono text-xs uppercase tracking-widest text-emerald-400">Get In Touch</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-white">Need a GHL Page, Funnel, or Remote Ops Partner?</h2>
+        <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+          Based in Davao del Sur, Philippines — open to full-time remote roles, GHL website/funnel builds, and executive/CRM support.
+        </p>
+
+        <div class="space-y-2.5 pt-2 text-sm">
+          <div class="flex items-center gap-3">
+            <span class="text-slate-400 w-16">Email:</span>
+            <span id="emailText" class="font-mono text-white">iamshemaiahaballe@gmail.com</span>
+            <button id="copyEmailBtn" type="button" class="px-2.5 py-1 rounded-md bg-slate-800 hover:bg-slate-700 text-xs font-medium text-emerald-300 transition cursor-pointer">
+              Copy
+            </button>
+          </div>
+          <div class="flex items-center gap-3">
+            <span class="text-slate-400 w-16">Phone:</span>
+            <span class="font-mono text-slate-200">+63 995 509 6073</span>
+          </div>
+        </div>
+      </div>
+
+      <form id="quickInquiryForm" class="lg:col-span-6 space-y-3.5 bg-slate-950/70 p-5 sm:p-6 rounded-2xl border border-slate-800/90">
+        <div>
+          <label class="block text-xs font-medium text-slate-300 mb-1">Your Name</label>
+          <input type="text" required placeholder="Jane Doe" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 focus:border-emerald-400 focus:outline-none text-sm text-white" />
+        </div>
+        <div>
+          <label class="block text-xs font-medium text-slate-300 mb-1">Your Email</label>
+          <input type="email" required placeholder="jane@company.com" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 focus:border-emerald-400 focus:outline-none text-sm text-white" />
+        </div>
+        <div>
+          <label class="block text-xs font-medium text-slate-300 mb-1">What do you need built or supported?</label>
+          <textarea rows="3" required placeholder="GHL funnel/website build, CRM pipeline cleanup, or full-time EA/ops support..." class="w-full px-3.5 py-2.5 rounded-xl bg-slate-900 border border-slate-700 focus:border-emerald-400 focus:outline-none text-sm text-white"></textarea>
+        </div>
+        <button type="submit" class="w-full py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-semibold text-sm transition cursor-pointer">
+          Prepare Message for Shemaiah
+        </button>
+        <p id="formFeedback" class="text-xs text-emerald-400 hidden"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="max-w-6xl mx-auto px-5 sm:px-8 py-8 border-t border-slate-800/70 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+    <div>© <span id="yearSpan">2026</span> Shemaiah Aballe · GoHighLevel &amp; Digital Systems Portfolio</div>
+    <div class="font-mono">Davao del Sur, PH</div>
+  </footer>
+
+  <!-- Modal -->
+  <div id="buildModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 p-4">
+    <div class="bg-card border border-slate-700 rounded-2xl max-w-lg w-full p-6 space-y-4 shadow-2xl">
+      <div class="flex items-start justify-between gap-4">
+        <div>
+          <span id="modalTag" class="font-mono text-xs text-emerald-400"></span>
+          <h3 id="modalTitle" class="text-xl font-bold text-white mt-1"></h3>
+        </div>
+        <button id="closeModalBtn" type="button" class="text-slate-400 hover:text-white text-lg leading-none cursor-pointer">✕</button>
+      </div>
+      <p id="modalDesc" class="text-sm text-slate-300 leading-relaxed"></p>
+      <div class="p-3.5 rounded-xl bg-slate-950 border border-slate-800 text-xs text-slate-300 space-y-1">
+        <div class="font-mono text-emerald-400">How It’s Built in GHL:</div>
+        <div id="modalSetup"></div>
+      </div>
+      <div class="flex justify-end gap-2 pt-2">
+        <button id="closeModalBtn2" type="button" class="px-4 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-white cursor-pointer">
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 sm:left-auto sm:translate-x-0 sm:right-5 z-50 hidden px-4 py-2.5 rounded-xl bg-emerald-500 text-slate-950 font-semibold text-xs shadow-xl text-center whitespace-nowrap">
+    Email copied to clipboard!
+  </div>
+
+  <script>
+    // Year
+    document.getElementById('yearSpan').textContent = new Date().getFullYear();
+
+    // Interactive GHL Flow Steps
+    const stepDetails = [
+      "Designed mobile-friendly sections in GoHighLevel with clear value propositions, social proof blocks, and a clean opt-in form that pushes lead details straight into the CRM.",
+      "Connected form submissions and booking links to a GHL calendar with automatic lead tags so every inquiry is categorized cleanly without manual sorting.",
+      "Routed new contacts into clear pipeline columns (New Lead, Booked Call, Follow-Up, Closed) so nothing gets lost in chat threads or spreadsheets.",
+      "Set up automated confirmation emails/SMS and timely follow-up reminders to keep prospects warm and save manual admin hours."
+    ];
+
+    const stepButtons = document.querySelectorAll('.flow-step');
+    const inspectorText = document.getElementById('inspectorText');
+    const inspectorBox = document.getElementById('stepInspector');
+    const simStatus = document.getElementById('simStatus');
+
+    function activateStep(idx) {
+      stepButtons.forEach((btn, i) => {
+        if (i === idx) {
+          btn.classList.remove('border-slate-800', 'bg-slate-900/60');
+          btn.classList.add('border-emerald-500/60', 'bg-slate-900/90');
+        } else {
+          btn.classList.remove('border-emerald-500/60', 'bg-slate-900/90');
+          btn.classList.add('border-slate-800', 'bg-slate-900/60');
+        }
+      });
+      inspectorBox.querySelector('.text-emerald-400').textContent = `// Stage 0${idx + 1} Breakdown`;
+      inspectorText.textContent = stepDetails[idx];
+      inspectorBox.classList.remove('pulse-step');
+      void inspectorBox.offsetWidth;
+      inspectorBox.classList.add('pulse-step');
+    }
+
+    stepButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const idx = Number(btn.dataset.step);
+        activateStep(idx);
+      });
+    });
+
+    document.getElementById('simulateBtn').addEventListener('click', () => {
+      simStatus.textContent = 'RUNNING...';
+      let current = 0;
+      activateStep(0);
+      const timer = setInterval(() => {
+        current++;
+        if (current < stepButtons.length) {
+          activateStep(current);
+        } else {
+          clearInterval(timer);
+          simStatus.textContent = 'COMPLETE ✓';
+          setTimeout(() => { simStatus.textContent = 'READY'; }, 2000);
+        }
+      }, 750);
+    });
+
+    // Project Filters
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const projectCards = document.querySelectorAll('.project-card');
+
+    filterBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const filter = btn.dataset.filter;
+        filterBtns.forEach((b) => {
+          b.className = 'filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-slate-300 hover:bg-slate-700 cursor-pointer';
+        });
+        btn.className = 'filter-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-emerald-500 text-slate-950 cursor-pointer';
+
+        projectCards.forEach((card) => {
+          if (filter === 'all' || card.dataset.category === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+
+    // Build Notes Modal
+    const modalData = {
+      funnel1: {
+        tag: 'LEAD FUNNEL · GHL',
+        title: 'Discovery Call & Consultation Funnel',
+        desc: 'Built to guide visitors from a clear headline and benefit overview straight to a calendar booking or qualification form without friction.',
+        setup: 'GHL Funnel Steps + Custom Form + Calendar Assignment + Automated Confirmation & Reminder Workflow.'
+      },
+      web1: {
+        tag: 'GHL WEBSITE · BRANDED',
+        title: 'Service Business & Agency Web Presence',
+        desc: 'Structured multi-section web layout pairing readable typography and cohesive Canva visuals with clear call-to-action buttons across desktop and mobile.',
+        setup: 'GHL Website Builder + Responsive Row/Column Spacing + Branded Graphics + Contact Form Integration.'
+      },
+      crm1: {
+        tag: 'CRM & PIPELINE',
+        title: 'Sales Pipeline & Follow-Up Tracker',
+        desc: 'Organizes incoming inquiries into predictable pipeline stages so teams know who needs follow-up, who booked, and where deals stand.',
+        setup: 'GHL Opportunities Pipeline + Contact Tags + Triggered Tasks & Status Updates.'
+      },
+      land1: {
+        tag: 'LANDING PAGE · CAMPAIGN',
+        title: 'Focused Offer & Campaign Landing Page',
+        desc: 'Distraction-free single-page layout focused on one specific offer, proof points, and fast lead capture.',
+        setup: 'GHL Standalone Page + High-Contrast CTA Blocks + Instant Lead Notification & CRM Sync.'
+      }
+    };
+
+    const buildModal = document.getElementById('buildModal');
+    document.querySelectorAll('.open-modal').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const item = modalData[btn.dataset.modal];
+        if (!item) return;
+        document.getElementById('modalTag').textContent = item.tag;
+        document.getElementById('modalTitle').textContent = item.title;
+        document.getElementById('modalDesc').textContent = item.desc;
+        document.getElementById('modalSetup').textContent = item.setup;
+        buildModal.classList.remove('hidden');
+        buildModal.classList.add('flex');
+      });
+    });
+
+    function closeModal() {
+      buildModal.classList.add('hidden');
+      buildModal.classList.remove('flex');
+    }
+    document.getElementById('closeModalBtn').addEventListener('click', closeModal);
+    document.getElementById('closeModalBtn2').addEventListener('click', closeModal);
+    buildModal.addEventListener('click', (e) => { if (e.target === buildModal) closeModal(); });
+
+    // Copy Email + Toast
+    const toast = document.getElementById('toast');
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.classList.remove('hidden');
+      setTimeout(() => { toast.classList.add('hidden'); }, 2200);
+    }
+
+    document.getElementById('copyEmailBtn').addEventListener('click', () => {
+      const email = document.getElementById('emailText').textContent.trim();
+      navigator.clipboard?.writeText(email);
+      showToast('Email copied to clipboard!');
+    });
+
+    // Inquiry Form Preview
+    document.getElementById('quickInquiryForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const feedback = document.getElementById('formFeedback');
+      feedback.textContent = 'Ready to send! You can email iamshemaiahaballe@gmail.com directly or copy the email address on the left.';
+      feedback.classList.remove('hidden');
+    });
+  </script>
+</body>
+</html>
