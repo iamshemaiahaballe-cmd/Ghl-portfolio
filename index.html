@@ -6,14 +6,16 @@
   <title>Shemaiah — Executive Assistant</title>
   <style>
     :root {
-      --bg: #090608;
-      --surface: rgba(24, 10, 14, 0.85);
-      --surface-2: rgba(38, 13, 20, 0.72);
-      --border: rgba(239, 68, 68, 0.22);
-      --crimson: #ef4444;
-      --crimson-deep: #991b1b;
-      --text: #f9fafb;
-      --muted: #a1a1aa;
+      --bg: #f4f4f6;
+      --surface: #ffffff;
+      --surface-soft: #fafafa;
+      --ink: #111318;
+      --muted: #6b7280;
+      --line: rgba(17, 19, 24, 0.08);
+      --accent: #ef4444;
+      --accent-soft: rgba(239, 68, 68, 0.12);
+      --shadow: 0 10px 28px rgba(17, 19, 24, 0.05);
+      --shadow-hover: 0 16px 36px rgba(17, 19, 24, 0.10);
     }
 
     * {
@@ -25,328 +27,500 @@
     body {
       font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
       background:
-        radial-gradient(circle at 15% 10%, rgba(220, 38, 38, 0.22), transparent 42%),
-        radial-gradient(circle at 85% 20%, rgba(153, 27, 27, 0.18), transparent 45%),
+        radial-gradient(circle at 12% 0%, rgba(239, 68, 68, 0.08), transparent 38%),
+        radial-gradient(circle at 90% 10%, rgba(249, 115, 22, 0.07), transparent 40%),
         var(--bg);
-      color: var(--text);
-      line-height: 1.45;
+      color: var(--ink);
       min-height: 100vh;
-      padding: 28px 18px;
+      padding: 20px 16px 32px;
+      line-height: 1.45;
     }
 
-    .container {
-      max-width: 960px;
+    .app {
+      max-width: 1020px;
       margin: 0 auto;
     }
 
-    .card {
+    /* Top Bar */
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
       background: var(--surface);
-      border: 1px solid var(--border);
-      backdrop-filter: blur(12px);
-      border-radius: 18px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 8px 14px;
+      box-shadow: var(--shadow);
+      margin-bottom: 14px;
     }
 
-    /* Top / Hero */
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding-left: 4px;
+    }
+
+    .brand-mark {
+      width: 28px;
+      height: 28px;
+      border-radius: 9px;
+      background: linear-gradient(135deg, #ef4444, #f97316);
+      display: grid;
+      place-items: center;
+      color: #fff;
+      font-size: 0.85rem;
+      font-weight: 800;
+    }
+
+    /* Gliding Pill Nav */
+    .nav-pills {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      background: var(--surface-soft);
+      padding: 4px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+    }
+
+    .nav-glider {
+      position: absolute;
+      top: 4px;
+      left: 4px;
+      height: calc(100% - 8px);
+      background: var(--ink);
+      border-radius: 999px;
+      transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), width 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+      z-index: 0;
+    }
+
+    .nav-btn {
+      position: relative;
+      z-index: 1;
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: color 0.2s ease;
+      white-space: nowrap;
+    }
+
+    .nav-btn.active {
+      color: #fff;
+    }
+
+    .cta-pill {
+      text-decoration: none;
+      background: linear-gradient(135deg, #ef4444, #dc2626);
+      color: #fff;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 8px 15px;
+      border-radius: 999px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .cta-pill:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 18px rgba(239, 68, 68, 0.28);
+    }
+
+    /* Cards & Hover Lift */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      box-shadow: var(--shadow);
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    /* Hero Strip */
     .hero {
       display: flex;
       flex-wrap: wrap;
-      justify-content: space-between;
       align-items: center;
-      gap: 20px;
-      padding: 24px;
-      margin-bottom: 16px;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 20px 24px;
+      margin-bottom: 14px;
+      animation: fadeUp 0.45s ease both;
     }
 
-    .badge {
-      display: inline-block;
-      font-size: 12px;
-      font-weight: 600;
-      color: #fca5a5;
-      background: rgba(239, 68, 68, 0.14);
-      border: 1px solid rgba(239, 68, 68, 0.35);
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: #dc2626;
+      background: var(--accent-soft);
       padding: 4px 10px;
       border-radius: 999px;
-      margin-bottom: 10px;
+      margin-bottom: 8px;
     }
 
     h1 {
-      font-size: clamp(1.6rem, 3.2vw, 2.2rem);
-      font-weight: 700;
-      letter-spacing: -0.02em;
+      font-size: clamp(1.5rem, 3vw, 2rem);
+      letter-spacing: -0.025em;
+      font-weight: 800;
     }
 
-    .sub {
+    .hero-sub {
       color: var(--muted);
-      font-size: 0.95rem;
-      max-width: 540px;
-      margin-top: 6px;
+      font-size: 0.9rem;
+      max-width: 550px;
+      margin-top: 5px;
     }
 
-    .actions {
+    .hero-actions {
       display: flex;
       gap: 10px;
       flex-wrap: wrap;
     }
 
-    .btn {
+    .btn-dark {
       text-decoration: none;
-      font-size: 0.88rem;
+      background: var(--ink);
+      color: #fff;
+      font-size: 0.84rem;
       font-weight: 600;
       padding: 10px 16px;
-      border-radius: 10px;
-      transition: 0.18s ease;
+      border-radius: 12px;
+      transition: transform 0.2s ease;
     }
 
-    .btn-primary {
-      background: linear-gradient(135deg, var(--crimson), var(--crimson-deep));
-      color: #fff;
-    }
-
-    .btn-ghost {
-      color: var(--text);
-      border: 1px solid var(--border);
-      background: var(--surface-2);
-    }
-
-    .btn:hover {
-      transform: translateY(-1px);
-      opacity: 0.95;
-    }
-
-    /* KPI Strip */
-    .kpis {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-      gap: 12px;
-      margin-bottom: 16px;
-    }
-
-    .kpi {
-      padding: 16px 18px;
-    }
-
-    .kpi-label {
-      font-size: 0.78rem;
-      color: var(--muted);
-    }
-
-    .kpi-val {
-      font-size: 1.35rem;
-      font-weight: 700;
-      color: #fca5a5;
-      margin-top: 4px;
-    }
-
-    /* Tabs */
-    .tabs {
-      display: flex;
-      gap: 8px;
-      margin-bottom: 14px;
-      flex-wrap: wrap;
-    }
-
-    .tab {
-      background: var(--surface);
-      color: var(--muted);
-      border: 1px solid var(--border);
-      padding: 8px 14px;
-      border-radius: 10px;
-      font-size: 0.86rem;
+    .btn-light {
+      text-decoration: none;
+      background: var(--surface-soft);
+      color: var(--ink);
+      border: 1px solid var(--line);
+      font-size: 0.84rem;
       font-weight: 600;
+      padding: 10px 16px;
+      border-radius: 12px;
+      transition: transform 0.2s ease;
       cursor: pointer;
     }
 
-    .tab.active {
-      background: linear-gradient(135deg, var(--crimson), var(--crimson-deep));
-      color: #fff;
-      border-color: transparent;
+    .btn-dark:hover, .btn-light:hover {
+      transform: translateY(-2px);
     }
 
-    /* Panels */
-    .panel {
+    /* KPI Row */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .kpi {
+      padding: 15px 18px;
+      animation: fadeUp 0.5s ease both;
+    }
+
+    .kpi-label {
+      font-size: 0.75rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .kpi-num {
+      font-size: 1.5rem;
+      font-weight: 800;
+      margin-top: 4px;
+      letter-spacing: -0.02em;
+    }
+
+    .kpi-badge {
+      display: inline-block;
+      margin-top: 6px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: #15803d;
+      background: rgba(22, 163, 74, 0.12);
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+
+    /* Tab Panels */
+    .view {
       display: none;
-      padding: 20px;
-      margin-bottom: 16px;
+      animation: fadeUp 0.35s ease both;
     }
 
-    .panel.active {
+    .view.active {
       display: block;
     }
 
-    .grid-2 {
+    .bento-3 {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      grid-template-columns: 1.05fr 1fr 1fr;
       gap: 14px;
     }
 
-    .box {
-      background: var(--surface-2);
-      border: 1px solid rgba(255, 255, 255, 0.06);
-      border-radius: 14px;
-      padding: 16px;
+    .bento-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
     }
 
-    .box h3 {
-      font-size: 1rem;
-      margin-bottom: 8px;
-      color: #fecaca;
+    .panel {
+      padding: 18px 20px;
     }
 
-    ul {
+    .panel-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    /* Gauge */
+    .gauge-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 6px 0 2px;
+    }
+
+    .gauge-val {
+      font-size: 1.5rem;
+      font-weight: 800;
+      margin-top: -28px;
+    }
+
+    .gauge-cap {
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    /* Minimal List */
+    .clean-list {
       list-style: none;
-      font-size: 0.9rem;
-      color: #e4e4e7;
+      display: grid;
+      gap: 8px;
     }
 
-    li {
-      padding: 4px 0;
+    .clean-list li {
+      font-size: 0.86rem;
+      color: #374151;
+      background: var(--surface-soft);
+      border: 1px solid var(--line);
+      padding: 9px 12px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
     }
 
-    li::before {
-      content: "• ";
-      color: var(--crimson);
-      font-weight: bold;
+    .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+      flex-shrink: 0;
     }
 
-    /* Footer */
-    footer {
+    /* Stack Chips */
+    .stack-row {
       display: flex;
       flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      padding: 14px 20px;
-      font-size: 0.84rem;
-      color: var(--muted);
+      gap: 8px;
+      margin-top: 12px;
     }
 
-    .tools {
-      color: #fca5a5;
+    .chip {
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 6px 11px;
+      border-radius: 999px;
+      background: var(--surface-soft);
+      border: 1px solid var(--line);
+    }
+
+    .chip.hot {
+      background: var(--accent-soft);
+      color: #dc2626;
+      border-color: rgba(239, 68, 68, 0.25);
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 860px) {
+      .kpi-grid, .bento-3, .bento-2 {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 560px) {
+      .kpi-grid, .bento-3, .bento-2 {
+        grid-template-columns: 1fr;
+      }
+      .topbar {
+        border-radius: 22px;
+      }
+      .nav-pills {
+        overflow-x: auto;
+        max-width: 100%;
+      }
     }
   </style>
 </head>
 <body>
-  <div class="container">
+  <div class="app">
+    <nav class="topbar" aria-label="Portfolio sections">
+      <div class="brand">
+        <span class="brand-mark">S</span>
+        <span>Shemaiah</span>
+      </div>
+
+      <div class="nav-pills" id="navPills">
+        <div class="nav-glider" id="navGlider"></div>
+        <button class="nav-btn active" data-view="overview">Overview</button>
+        <button class="nav-btn" data-view="ea">EA Support</button>
+        <button class="nav-btn" data-view="ghl">CRM &amp; GHL</button>
+        <button class="nav-btn" data-view="stack">Tools</button>
+      </div>
+
+      <a class="cta-pill" href="mailto:iamshemaiahaballe@gmail.com">Hire Me</a>
+    </nav>
+
     <header class="card hero">
       <div>
-        <span class="badge">Executive Assistant • Operations &amp; CRM Support</span>
-        <h1>Shemaiah</h1>
-        <p class="sub">
-          I run inbox triage, calendar coordination, SOPs, and GoHighLevel workflows so founders stay focused on high-leverage work.
+        <span class="tag">● Executive Assistant • Operations &amp; CRM Support</span>
+        <h1>Executive Assistant for Busy Founders</h1>
+        <p class="hero-sub">
+          Inbox &amp; calendar control, SOP documentation, client follow-ups, and GoHighLevel CRM workflows—clean, reliable, and low-scroll.
         </p>
       </div>
-      <div class="actions">
-        <a class="btn btn-primary" href="#contact">Book / Inquire</a>
-        <a class="btn btn-ghost" href="mailto:your@email.com">Email Me</a>
+      <div class="hero-actions">
+        <a class="btn-dark" href="mailto:iamshemaiahaballe@gmail.com?subject=Executive%20Assistant%20Opportunity">Email Shemaiah</a>
+        <button class="btn-light" type="button" onclick="selectView('stack')">View Stack</button>
       </div>
     </header>
 
-    <section class="kpis" aria-label="Highlights">
+    <section class="kpi-grid" aria-label="Key highlights">
       <div class="card kpi">
         <div class="kpi-label">Primary Role</div>
-        <div class="kpi-val">Executive VA</div>
+        <div class="kpi-num"><span class="count" data-target="100">0</span>%</div>
+        <span class="kpi-badge">Executive VA</span>
       </div>
       <div class="card kpi">
-        <div class="kpi-label">Core Focus</div>
-        <div class="kpi-val">Ops &amp; Admin</div>
+        <div class="kpi-label">Daily Ops &amp; SOPs</div>
+        <div class="kpi-num"><span class="count" data-target="24">0</span>h</div>
+        <span class="kpi-badge">Async Ready</span>
       </div>
       <div class="card kpi">
-        <div class="kpi-label">Systems Edge</div>
-        <div class="kpi-val">GoHighLevel</div>
+        <div class="kpi-label">CRM &amp; Funnels</div>
+        <div class="kpi-num">GHL</div>
+        <span class="kpi-badge">Pipelines &amp; Booking</span>
       </div>
       <div class="card kpi">
-        <div class="kpi-label">Turnaround</div>
-        <div class="kpi-val">Fast &amp; Async</div>
+        <div class="kpi-label">Execution</div>
+        <div class="kpi-num">Fast</div>
+        <span class="kpi-badge">Detail-First</span>
       </div>
     </section>
 
-    <div class="tabs" role="tablist">
-      <button class="tab active" data-target="ea">Executive Support</button>
-      <button class="tab" data-target="systems">CRM &amp; GoHighLevel</button>
-      <button class="tab" data-target="growth">Research &amp; Media</button>
-    </div>
+    <section id="overview" class="view active">
+      <div class="bento-3">
+        <div class="card panel">
+          <div class="panel-title"><span>Ops Readiness</span></div>
+          <div class="gauge-wrap">
+            <svg width="170" height="96" viewBox="0 0 170 96">
+              <path d="M 18 84 A 67 67 0 0 1 152 84" fill="none" stroke="#eceef2" stroke-width="14" stroke-linecap="round" />
+              <path id="gaugeArc" d="M 18 84 A 67 67 0 0 1 152 84" fill="none" stroke="#ef4444" stroke-width="14" stroke-linecap="round" stroke-dasharray="210" stroke-dashoffset="210" style="transition: stroke-dashoffset 1s cubic-bezier(0.22, 1, 0.36, 1);" />
+            </svg>
+            <div class="gauge-val">98%</div>
+            <div class="gauge-cap">Inbox, Calendar &amp; Task Clarity</div>
+          </div>
+        </div>
 
-    <section id="ea" class="card panel active">
-      <div class="grid-2">
-        <div class="box">
-          <h3>Inbox &amp; Calendar Control</h3>
-          <ul>
-            <li>Daily email filtering, prioritization &amp; replies</li>
-            <li>Time-zone scheduling &amp; meeting prep</li>
-            <li>Follow-up reminders &amp; deadline tracking</li>
+        <div class="card panel">
+          <div class="panel-title"><span>Executive Support</span></div>
+          <ul class="clean-list">
+            <li><span class="dot"></span>Inbox triage &amp; priority replies</li>
+            <li><span class="dot"></span>Calendar scheduling &amp; prep</li>
+            <li><span class="dot"></span>SOPs, notes &amp; task tracking</li>
           </ul>
         </div>
-        <div class="box">
-          <h3>Operations &amp; Documentation</h3>
-          <ul>
-            <li>Clear SOPs &amp; repeatable team checklists</li>
-            <li>Task boards, trackers &amp; weekly recaps</li>
-            <li>Client onboarding &amp; account coordination</li>
-          </ul>
-        </div>
-      </div>
-    </section>
 
-    <section id="systems" class="card panel">
-      <div class="grid-2">
-        <div class="box">
-          <h3>GoHighLevel Pipelines</h3>
-          <ul>
-            <li>Lead stages, tags &amp; automated follow-ups</li>
-            <li>Booking calendars &amp; appointment reminders</li>
-            <li>Clean CRM hygiene &amp; status visibility</li>
-          </ul>
-        </div>
-        <div class="box">
-          <h3>Funnels &amp; Landing Pages</h3>
-          <ul>
-            <li>Opt-in &amp; booking funnel setups</li>
-            <li>Basic page updates &amp; form routing</li>
-            <li>Workflow testing &amp; launch checklists</li>
+        <div class="card panel">
+          <div class="panel-title"><span>Client &amp; CRM Ops</span></div>
+          <ul class="clean-list">
+            <li><span class="dot"></span>GoHighLevel pipelines &amp; bookings</li>
+            <li><span class="dot"></span>Lead research &amp; follow-ups</li>
+            <li><span class="dot"></span>Client onboarding &amp; light media</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <section id="growth" class="card panel">
-      <div class="grid-2">
-        <div class="box">
-          <h3>Lead Research &amp; Outreach Prep</h3>
-          <ul>
-            <li>Targeted prospect lists &amp; data cleanup</li>
-            <li>Competitor &amp; market quick briefs</li>
-            <li>Outreach trackers &amp; pipeline notes</li>
+    <section id="ea" class="view">
+      <div class="bento-2">
+        <div class="card panel">
+          <div class="panel-title"><span>Inbox &amp; Schedule Control</span></div>
+          <ul class="clean-list">
+            <li><span class="dot"></span>Filter urgent threads from noise</li>
+            <li><span class="dot"></span>Coordinate calls across time zones</li>
+            <li><span class="dot"></span>Track action items &amp; deadlines</li>
           </ul>
         </div>
-        <div class="box">
-          <h3>Light Content &amp; Asset Support</h3>
-          <ul>
-            <li>Simple graphics &amp; slide/deck formatting</li>
-            <li>Short-form video cuts &amp; captions</li>
-            <li>File organization across shared drives</li>
+        <div class="card panel">
+          <div class="panel-title"><span>Founder Operations &amp; SOPs</span></div>
+          <ul class="clean-list">
+            <li><span class="dot"></span>Turn repeat tasks into clear SOPs</li>
+            <li><span class="dot"></span>Maintain trackers &amp; weekly recaps</li>
+            <li><span class="dot"></span>Keep shared drives &amp; handoffs tidy</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <footer id="contact" class="card">
-      <div><strong>Shemaiah</strong> — Executive Assistant</div>
-      <div class="tools">GoHighLevel • Google Workspace • Notion • Slack • CapCut</div>
-    </footer>
-  </div>
+    <section id="ghl" class="view">
+      <div class="bento-2">
+        <div class="card panel">
+          <div class="panel-title"><span>GoHighLevel CRM &amp; Workflows</span></div>
+          <ul class="clean-list">
+            <li><span class="dot"></span>Pipeline stages, tags &amp; reminders</li>
+            <li><span class="dot"></span>Booking calendars &amp; follow-up flows</li>
+            <li><span class="dot"></span>Lead hygiene &amp; status visibility</li>
+          </ul>
+        </div>
+        <div class="card panel">
+          <div class="panel-title"><span>Leads, Funnels &amp; Light Assets</span></div>
+          <ul class="clean-list">
+            <li><span class="dot"></span>Landing pages, forms &amp; funnel builds</li>
+            <li><span class="dot"></span>Targeted lead lists &amp; outreach prep</li>
+            <li><span class="dot"></span>Simple graphics &amp; short video cuts</li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-  <script>
-    const tabs = document.querySelectorAll(".tab");
-    const panels = document.querySelectorAll(".panel");
-
-    tabs.forEach((tab) => {
-      tab.addEventListener("click", () => {
-        tabs.forEach((t) => t.classList.remove("active"));
-        panels.forEach((p) => p.classList.remove("active"));
-        tab.classList.add("active");
-        document.getElementById(tab.dataset.target).classList.add("active");
-      });
-    });
-  </script>
-</body>
-</html>
+    <section id="stack" class
