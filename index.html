@@ -180,4 +180,546 @@
     }
 
     .hero-photo-card img {
-      width:
+      width: 100%;
+      aspect-ratio: 4 / 4.5;
+      object-fit: cover;
+      border-radius: 10px;
+      display: block;
+      background-color: var(--bg-accent);
+    }
+
+    .photo-caption {
+      margin-top: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      padding: 0 4px;
+    }
+
+    /* Section Styling */
+    section {
+      padding: 56px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .section-header {
+      margin-bottom: 32px;
+    }
+
+    .section-eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    h2 {
+      font-family: 'Fraunces', serif;
+      font-size: 1.85rem;
+      color: var(--text-primary);
+    }
+
+    .section-sub {
+      color: var(--text-secondary);
+      font-size: 0.96rem;
+      margin-top: 6px;
+    }
+
+    /* Capabilities Grid */
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+
+    .card h3 {
+      font-size: 1.1rem;
+      margin-bottom: 8px;
+      color: var(--text-primary);
+    }
+
+    .card p {
+      font-size: 0.93rem;
+      color: var(--text-secondary);
+    }
+
+    .tag-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .tag {
+      background: var(--bg-main);
+      border: 1px solid var(--border);
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+    }
+
+    /* Evidence & Credentials Gallery */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .evidence-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      cursor: pointer;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+
+    .evidence-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent);
+    }
+
+    .evidence-thumb {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background: var(--bg-accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .evidence-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .placeholder-hint {
+      text-align: center;
+      padding: 16px;
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+    }
+
+    .evidence-body {
+      padding: 18px;
+    }
+
+    .evidence-type {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+
+    .evidence-body h3 {
+      font-size: 1rem;
+      margin-bottom: 6px;
+    }
+
+    .evidence-body p {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+    }
+
+    /* Tools Strip */
+    .tools-strip {
+      background: var(--bg-accent);
+      border-radius: 14px;
+      padding: 24px 28px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .tools-label {
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: var(--text-primary);
+    }
+
+    .tools-items {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .tool-pill {
+      background: var(--bg-card);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      border: 1px solid var(--border);
+    }
+
+    /* Contact / CTA */
+    .cta-box {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 40px;
+      text-align: center;
+      box-shadow: var(--shadow);
+    }
+
+    .cta-box h2 {
+      margin-bottom: 10px;
+    }
+
+    .cta-box p {
+      color: var(--text-secondary);
+      max-width: 520px;
+      margin: 0 auto 24px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 32px 0 48px;
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+    }
+
+    /* Lightbox Modal for Diplomas & Work Screenshots */
+    .modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(20, 24, 28, 0.85);
+      z-index: 999;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .modal.open {
+      display: flex;
+    }
+
+    .modal-content {
+      max-width: 860px;
+      width: 100%;
+      background: var(--bg-card);
+      border-radius: 12px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .modal-content img {
+      width: 100%;
+      max-height: 75vh;
+      object-fit: contain;
+      background: #111;
+      display: block;
+    }
+
+    .modal-caption {
+      padding: 16px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .close-btn {
+      background: var(--bg-accent);
+      border: none;
+      padding: 8px 14px;
+      border-radius: 6px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    @media (max-width: 820px) {
+      .hero {
+        grid-template-columns: 1fr;
+        padding-top: 44px;
+      }
+      .grid-4, .gallery-grid {
+        grid-template-columns: 1fr;
+      }
+      .nav-links a:not(.btn-primary) {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav-inner">
+      <a href="#" class="logo">Shemaiah Aballe</a>
+      <nav class="nav-links">
+        <a href="#capabilities">Capabilities</a>
+        <a href="#proof">Work Evidence</a>
+        <a href="#credentials">Diplomas & Certs</a>
+        <a href="#contact" class="btn-primary">Get in Touch</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero" style="border-top: none;">
+      <div>
+        <div class="badge">
+          <span class="badge-dot"></span>
+          Available for Remote Executive Support
+        </div>
+        <h1>Calm, organized operational support for busy founders.</h1>
+        <p>
+          I’m Shemaiah—an Executive Assistant & GoHighLevel Operations Specialist. I keep inboxes clear, pipelines moving, and backend systems running smoothly so you can stay focused on high-level decisions.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn-primary">Work With Me</a>
+          <a href="#proof" class="btn-secondary">View Work & Credentials</a>
+        </div>
+      </div>
+
+      <div class="hero-photo-card">
+        <!-- REPLACE 'your-photo.jpg' with your actual photo filename in your GitHub repo -->
+        <img src="your-photo.jpg" alt="Shemaiah Aballe" onerror="this.src='https://placehold.co/500x560/F2EDE4/2C5E4F?text=Your+Photo+Here'" />
+        <div class="photo-caption">
+          <strong>Shemaiah Aballe</strong>
+          <span>Davao del Sur, PH • Remote</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Capabilities -->
+    <section id="capabilities">
+      <div class="section-header">
+        <div class="section-eyebrow">How I Help</div>
+        <h2>Executive Operations & Systems</h2>
+        <p class="section-sub">Reliable day-to-day execution backed by clean technical workflows.</p>
+      </div>
+
+      <div class="grid-4">
+        <div class="card">
+          <h3>Executive & Inbox Operations</h3>
+          <p>Proactive calendar coordination, inbox triage, client follow-ups, SOP documentation, and organized workspace management.</p>
+          <div class="tag-list">
+            <span class="tag">Inbox & Calendar</span>
+            <span class="tag">SOPs & Docs</span>
+            <span class="tag">Client Comms</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>GoHighLevel & CRM Workflows</h3>
+          <p>Building automated pipelines, landing pages, appointment calendars, trigger workflows, and clean contact tagging.</p>
+          <div class="tag-list">
+            <span class="tag">GoHighLevel</span>
+            <span class="tag">Funnels & Forms</span>
+            <span class="tag">Automations</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Lead Research & Outreach</h3>
+          <p>Targeted prospect list building, CRM data enrichment, and structured outreach tracking to keep sales pipelines full.</p>
+          <div class="tag-list">
+            <span class="tag">Lead Gen</span>
+            <span class="tag">Data Hygiene</span>
+            <span class="tag">Outreach Ops</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Digital & Content Support</h3>
+          <p>Short-form video clipping, clean branded graphics, and web page updates to keep your online presence consistent.</p>
+          <div class="tag-list">
+            <span class="tag">Canva</span>
+            <span class="tag">CapCut</span>
+            <span class="tag">Web Updates</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tools-strip" style="margin-top: 24px;">
+        <span class="tools-label">Core Stack:</span>
+        <div class="tools-items">
+          <span class="tool-pill">GoHighLevel</span>
+          <span class="tool-pill">Google Workspace</span>
+          <span class="tool-pill">Notion</span>
+          <span class="tool-pill">Microsoft Office</span>
+          <span class="tool-pill">Canva</span>
+          <span class="tool-pill">CapCut</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Past Work Evidence Section -->
+    <section id="proof">
+      <div class="section-header">
+        <div class="section-eyebrow">Track Record</div>
+        <h2>Evidence of Past Work</h2>
+        <p class="section-sub">Click any card to view full-resolution screenshots of systems, trackers, and projects.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <!-- Evidence Item 1 -->
+        <div class="evidence-card" onclick="openModal('work-ghl-workflow.jpg', 'GoHighLevel Automated Lead & Booking Pipeline')">
+          <div class="evidence-thumb">
+            <!-- Upload 'work-ghl-workflow.jpg' to your repo later -->
+            <img src="work-ghl-workflow.jpg" alt="GoHighLevel Workflow" onerror="this.src='https://placehold.co/600x380/F2EDE4/525D6A?text=Add+work-ghl-workflow.jpg'" />
+          </div>
+          <div class="evidence-body">
+            <div class="evidence-type">CRM & Automation</div>
+            <h3>GHL Lead & Booking Workflow</h3>
+            <p>End-to-end automated follow-up sequence and calendar booking pipeline built in GoHighLevel.</p>
+          </div>
+        </div>
+
+        <!-- Evidence Item 2 -->
+        <div class="evidence-card" onclick="openModal('work-funnel.jpg', 'High-Converting Landing Page & Funnel Build')">
+          <div class="evidence-thumb">
+            <!-- Upload 'work-funnel.jpg' to your repo later -->
+            <img src="work-funnel.jpg" alt="Landing Page Build" onerror="this.src='https://placehold.co/600x380/F2EDE4/525D6A?text=Add+work-funnel.jpg'" />
+          </div>
+          <div class="evidence-body">
+            <div class="evidence-type">Web & Funnels</div>
+            <h3>Client Funnel & Capture Page</h3>
+            <p>Responsive web page design with integrated forms, tagging, and instant lead notifications.</p>
+          </div>
+        </div>
+
+        <!-- Evidence Item 3 -->
+        <div class="evidence-card" onclick="openModal('work-ops-tracker.jpg', 'Executive Operations & Lead Tracking System')">
+          <div class="evidence-thumb">
+            <!-- Upload 'work-ops-tracker.jpg' to your repo later -->
+            <img src="work-ops-tracker.jpg" alt="Operations Tracker" onerror="this.src='https://placehold.co/600x380/F2EDE4/525D6A?text=Add+work-ops-tracker.jpg'" />
+          </div>
+          <div class="evidence-body">
+            <div class="evidence-type">Admin & Research</div>
+            <h3>Lead & Operations Tracker</h3>
+            <p>Structured outreach database and SOP workspace keeping daily executive tasks on schedule.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Diplomas & Credentials Section -->
+    <section id="credentials">
+      <div class="section-header">
+        <div class="section-eyebrow">Education & Verification</div>
+        <h2>Diplomas & Certifications</h2>
+        <p class="section-sub">Academic background and verified training credentials. Click to inspect.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <!-- Diploma 1 -->
+        <div class="evidence-card" onclick="openModal('diploma-1.jpg', 'Academic Diploma / Transcript Record')">
+          <div class="evidence-thumb">
+            <!-- Upload 'diploma-1.jpg' to your repo later -->
+            <img src="diploma-1.jpg" alt="Academic Diploma" onerror="this.src='https://placehold.co/600x380/F2EDE4/2C5E4F?text=Add+diploma-1.jpg'" />
+          </div>
+          <div class="evidence-body">
+            <div class="evidence-type">Academic Record</div>
+            <h3>Higher Education & Coursework</h3>
+            <p>Background in Information Technology and Healthcare/Nursing operations—combining technical fluency with high-stakes precision.</p>
+          </div>
+        </div>
+
+        <!-- Certificate 2 -->
+        <div class="evidence-card" onclick="openModal('cert-va.jpg', 'Executive Virtual Assistant & CRM Training')">
+          <div class="evidence-thumb">
+            <!-- Upload 'cert-va.jpg' to your repo later -->
+            <img src="cert-va.jpg" alt="VA Certification" onerror="this.src='https://placehold.co/600x380/F2EDE4/2C5E4F?text=Add+cert-va.jpg'" />
+          </div>
+          <div class="evidence-body">
+            <div class="evidence-type">Certification</div>
+            <h3>Executive VA & Systems Operations</h3>
+            <p>Verified training in remote executive support, client management, and CRM automation workflows.</p>
+          </div>
+        </div>
+
+        <!-- Certificate 3 -->
+        <div class="evidence-card" onclick="openModal('cert-2.jpg', 'Additional Credential / Award')">
+          <div class="evidence-thumb">
+            <!-- Upload 'cert-2.jpg' to your repo later -->
+            <img src="cert-2.jpg" alt="Additional Certificate" onerror="this.src='https://placehold.co/600x380/F2EDE4/2C5E4F?text=Add+cert-2.jpg'" />
+          </div>
+          <div class="evidence-body">
+            <div class="evidence-type">Credential</div>
+            <h3>Specialized Training / Recognition</h3>
+            <p>Additional milestone certificate—swap in your preferred document anytime.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section id="contact">
+      <div class="cta-box">
+        <div class="section-eyebrow">Let’s Connect</div>
+        <h2>Ready to hand off the daily busywork?</h2>
+        <p>Reach out directly to discuss how I can support your inbox, calendar, and GoHighLevel systems.</p>
+        <div class="hero-actions" style="justify-content: center;">
+          <!-- Replace with your preferred email or LinkedIn URL -->
+          <a href="mailto:iamshemaiahaballe@gmail.com" class="btn-primary">Send an Email</a>
+          <a href="https://www.linkedin.com" target="_blank" class="btn-secondary">Connect on LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      © 2026 Shemaiah Aballe • Executive Assistant & Operations Specialist
+    </div>
+  </footer>
+
+  <!-- Click-to-Zoom Lightbox Modal -->
+  <div class="modal" id="imageModal" onclick="closeModal()">
+    <div class="modal-content" onclick="event.stopPropagation()">
+      <img id="modalImg" src="" alt="Preview" />
+      <div class="modal-caption">
+        <strong id="modalTitle">Document Preview</strong>
+        <button class="close-btn" onclick="closeModal()">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function openModal(src, title) {
+      const modal = document.getElementById('imageModal');
+      const img = document.getElementById('modalImg');
+      const caption = document.getElementById('modalTitle');
+      img.src = src;
+      caption.textContent = title;
+      modal.classList.add('open');
+    }
+
+    function closeModal() {
+      document.getElementById('imageModal').classList.remove('open');
+    }
+
+    document.addEventListener('keydown', function(e) {
+      if (e.key === 'Escape') closeModal();
+    });
+  </script>
+
+</body>
+</html>
