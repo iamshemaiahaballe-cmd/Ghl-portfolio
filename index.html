@@ -394,6 +394,17 @@
       margin: 0 auto 24px;
     }
 
+    .copy-email-btn {
+      background: none;
+      border: none;
+      color: var(--accent);
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: underline;
+      font-family: inherit;
+      font-size: inherit;
+    }
+
     footer {
       text-align: center;
       padding: 32px 0 48px;
@@ -664,9 +675,14 @@
         <h2>Ready to hand off the daily busywork?</h2>
         <p>Reach out directly to discuss how I can support your inbox, calendar, and GoHighLevel systems.</p>
         <div class="hero-actions" style="justify-content: center;">
-          <a href="mailto:iamshemaiahaballe@gmail.com" class="btn-primary">Send an Email</a>
+          <a href="mailto:iamshemaiahaballe@gmail.com?subject=Executive%20Assistant%20%26%20GoHighLevel%20Inquiry%20%E2%80%94%20Shemaiah%20Aballe&body=Hi%20Shemaiah%2C%0A%0AI%20saw%20your%20portfolio%20and%20would%20love%20to%20chat%20about%3A%0A-%20Role%20or%20project%3A%20%0A-%20Timezone%20%2F%20hours%3A%20%0A-%20Best%20time%20to%20connect%3A%20" class="btn-primary">Send an Email</a>
           <a href="https://www.linkedin.com/in/shem-aballe-1508253b7/" target="_blank" rel="noopener noreferrer" class="btn-secondary">Connect on LinkedIn</a>
         </div>
+        <p style="margin-top: 14px; font-size: 0.88rem; color: var(--text-secondary);">
+          Prefer pasting directly?
+          <button type="button" class="copy-email-btn" onclick="copyEmail()">Copy iamshemaiahaballe@gmail.com</button>
+          <span id="copyStatus" style="margin-left: 6px;"></span>
+        </p>
       </div>
     </section>
   </main>
@@ -700,6 +716,20 @@
 
     function closeModal() {
       document.getElementById('imageModal').classList.remove('open');
+    }
+
+    function copyEmail() {
+      const email = 'iamshemaiahaballe@gmail.com';
+      const status = document.getElementById('copyStatus');
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(email).then(() => {
+          if (status) status.textContent = 'Copied!';
+        }).catch(() => {
+          if (status) status.textContent = email;
+        });
+      } else if (status) {
+        status.textContent = email;
+      }
     }
 
     document.addEventListener('keydown', function(e) {
